@@ -1,0 +1,82 @@
+:root {
+    --verde-principal: #5f7a61;
+    --verde-secundario: #7d9277;
+    --verde-claro: #dfe7dc;
+
+    --tierra-claro: #e7dfd3;
+    --tierra-medio: #c8b9a6;
+
+    --texto: #2f332f;
+    --fondo: #f5f3ef;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+/* Hero */
+#inicio {
+    background-color: var(--verde-claro);
+}
+
+/* Cards */
+.card {
+    border: 1px solid var(--tierra-medio);
+}
+
+.card-header {
+    background-color: var(--verde-claro);
+}
+
+.card img {
+    object-fit: cover;
+}
+
+/* Carousel */
+.carousel img {
+    object-fit: cover;
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: var(--verde-claro);
+    color: var(--texto);
+}
+
+/* Footer */
+footer {
+    background-color: var(--verde-principal) !important;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--verde-principal);
+    border-color: var(--verde-principal);
+}
+
+.btn-primary:hover {
+    background-color: var(--verde-secundario);
+    border-color: var(--verde-secundario);
+}
+
+.btn-outline-secondary {
+    color: var(--verde-principal);
+    border-color: var(--verde-principal);
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--verde-principal);
+    border-color: var(--verde-principal);
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--verde-principal) !important;
+}
+
+/* Secciones claras */
+.bg-light {
+    background-color: var(--tierra-claro) !important;
+}
